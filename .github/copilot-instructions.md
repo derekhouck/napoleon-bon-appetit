@@ -11,6 +11,15 @@ No JavaScript tooling, test suite, or linter exists in this repo — it's plain 
 ```bash
 bundle install           # install gems (first time / after Gemfile changes)
 bundle exec jekyll serve # local dev server with live rebuild, http://localhost:4000
+```
+
+On Apple Silicon (arm64) macOS, `bundle install` can fail to build the native `ffi`
+gem (`ffi_prep_closure_loc() in -lffi... no`). Fix by pointing the build at Homebrew's
+libffi before installing:
+
+```bash
+bundle config build.ffi --with-ldflags="-L$(brew --prefix libffi)/lib" --with-cppflags="-I$(brew --prefix libffi)/include"
+bundle install
 bundle exec jekyll build # one-off build to _site/
 ```
 
