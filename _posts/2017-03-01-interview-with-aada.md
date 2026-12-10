@@ -10,6 +10,8 @@ categories:
     - News
 ---
 
+**Update:** “Napoleon Bon Appétit” is no longer available on Amazon Prime Video. You can now watch the series on [YouTube](https://www.youtube.com/@napoleonbonappetit/).
+
 Napoleon himself, [Derek Houck](http://derekhouck.com), was recently interviewed by [The American Academy of Dramatic Arts](https://www.aada.edu/) Academy News about *Napoleon Bon Appétit’s* recent invasion of [Amazon Prime Video](http://amzn.to/2fAUTDM). Derek talking about the inspiration for the series, his lack of culinary skill, and future projects. On the prospect of there being a third season, Derek has this to say:
 
 > A third season has been written. But at this point, we’d need some outside help to make it happen.
